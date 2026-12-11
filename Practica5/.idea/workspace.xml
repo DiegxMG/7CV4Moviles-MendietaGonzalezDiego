@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a4ccb36e-1dfc-4b38-bcc4-aec45780f635" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Practica5/backend_docker/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cliente_flutter/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/cliente_flutter/lib/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../ProyectoMoviles" beforeDir="false" afterPath="$PROJECT_DIR$/../ProyectoMoviles" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -18,7 +17,7 @@
     <option name="formatViaClangd" value="false" />
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
