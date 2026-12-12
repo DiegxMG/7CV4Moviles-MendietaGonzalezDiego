@@ -1,0 +1,17 @@
+{
+  "name": "ra10-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/api.test.js",
+    "qr": "node ../tools/make-qr.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

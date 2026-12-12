@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Ra10Tv" parent="android:Theme.Material.NoActionBar" />
+</resources>

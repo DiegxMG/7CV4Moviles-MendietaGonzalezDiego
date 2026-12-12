@@ -1,0 +1,5 @@
+[
+  {"id":"duck","title":"Pato","description":"Modelo glTF de ejemplo con filtro sepia.","modelAsset":"models/duck.glb","filter":"sepia","requiredRole":"guest","animated":false},
+  {"id":"box","title":"Caja animada","description":"Caja con animación incluida en el modelo.","modelAsset":"models/box.glb","filter":"none","requiredRole":"guest","animated":true},
+  {"id":"cesiumman","title":"Hombre Cesium","description":"Personaje animado. Requiere cuenta con rol member.","modelAsset":"models/cesiumman.glb","filter":"grayscale","requiredRole":"member","animated":true}
+]
